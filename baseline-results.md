@@ -10,9 +10,9 @@ MathWorks
 
 | Area | Result |
 |---|---|
-| Python Knowledge | To be updated |
-| Programming Logic | To be updated |
-| Data Literacy | To be updated |
+| Python Knowledge | Beginner |
+| Programming Logic | Beginner |
+| Data Literacy | Beginner |
 
 ## Learning Progress
 - Practised Python variables and data types.
@@ -27,7 +27,7 @@ MathWorks
 5. Factorial Calculation
 
 ## Challenges Faced
-To be updated based on actual experience.
+Understanding indentation, loop ranges and converting input to the correct data type.
 
 ## Next Steps
 Continue learning Python and explore MATLAB and Simulink.
